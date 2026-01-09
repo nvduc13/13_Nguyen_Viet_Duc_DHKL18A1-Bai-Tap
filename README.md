@@ -1,1 +1,4 @@
-# 13_Nguyen_Viet_Duc_DHKL18A1-Bai-Tap
+STT 13
+Name : Nguyễn Việt Đức
+MSV: 24174600046
+Class DHKL18A1HN
